@@ -1,0 +1,1 @@
+# GitSec test — bilinçli olarak boş / minimal
